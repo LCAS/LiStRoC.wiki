@@ -6,7 +6,7 @@
 
 We, [L-CAS](https://lcas.lincoln.ac.uk/wp/), initiated the __[Lincoln Students Robotics Club (LiStRoC)](https://www.facebook.com/groups/LiStRoC/)__ to offer our students an opportunity to engage with robotics research right from the start. In this club, you'll get the support, access to the hardware and software, and our team's expertise to bring about new concepts, ideas, and system implemented on real robots. This initiative is student-led, supported by the [research students and academics of L-CAS](https://lcas.lincoln.ac.uk/wp/people/). 
 
-So, if you are a Lincoln student who was to engage more with robotics and AI research, here is your opportunity to engage and become part of the team.
+So, if you are a Lincoln student who was to engage more with robotics and AI research, here is your opportunity to do so and become part of the team.
  
 ## Join and Stay in touch 
 
